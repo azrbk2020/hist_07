@@ -6,13 +6,13 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig({
-  base: '/hist_07/',
+  base: '/NEW_REPO_NAME/',
   plugins: [
     react(),
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      scope: '/hist_07/',
+      scope: '/NEW_REPO_NAME/',
       manifestFilename: 'manifest.webmanifest',
       includeAssets: [
         'icon.svg',
@@ -22,7 +22,7 @@ export default defineConfig({
         'pwa-maskable-512x512.png',
       ],
       manifest: {
-        id: '/hist_07/',
+        id: '/NEW_REPO_NAME/',
         name: 'История России — Умная подготовка к ЕГЭ 2027',
         short_name: 'История ЕГЭ',
         description:
@@ -30,24 +30,24 @@ export default defineConfig({
         theme_color: '#1E3A8A',
         background_color: '#F7F7F5',
         display: 'standalone',
-        start_url: '/hist_07/',
-        scope: '/hist_07/',
+        start_url: '/NEW_REPO_NAME/',
+        scope: '/NEW_REPO_NAME/',
         lang: 'ru',
         icons: [
           {
-            src: '/hist_07/pwa-192x192.png',
+            src: '/NEW_REPO_NAME/pwa-192x192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/hist_07/pwa-512x512.png',
+            src: '/NEW_REPO_NAME/pwa-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/hist_07/pwa-maskable-512x512.png',
+            src: '/NEW_REPO_NAME/pwa-maskable-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
@@ -56,7 +56,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,webmanifest}'],
-        navigateFallback: '/hist_07/index.html',
+        navigateFallback: '/NEW_REPO_NAME/index.html',
+        navigateFallbackDenylist: [/^\/api\//, /^\/NEW_REPO_NAME\/api\//],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
