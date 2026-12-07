@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#1E3A8A"/>
+  <rect x="40" y="40" width="432" height="432" rx="72" stroke="#93C5FD" stroke-opacity="0.3" stroke-width="6"/>
+  <path d="M148 164C148 150.745 158.745 140 172 140H244C250.627 140 256 145.373 256 152V372C256 365.373 250.627 360 244 360H172C158.745 360 148 349.255 148 336V164Z" fill="#F8FAFC"/>
+  <path d="M364 164C364 150.745 353.255 140 340 140H268C261.373 140 256 145.373 256 152V372C256 365.373 261.373 360 268 360H340C353.255 360 364 349.255 364 336V164Z" fill="#E2E8F0"/>
+  <rect x="176" y="182" width="52" height="12" rx="6" fill="#1E3A8A"/>
+  <rect x="176" y="212" width="52" height="10" rx="5" fill="#64748B"/>
+  <rect x="176" y="240" width="44" height="10" rx="5" fill="#64748B"/>
+  <rect x="284" y="182" width="52" height="12" rx="6" fill="#1E3A8A"/>
+  <rect x="284" y="212" width="52" height="10" rx="5" fill="#64748B"/>
+  <rect x="284" y="240" width="44" height="10" rx="5" fill="#64748B"/>
+  <path d="M256 286L278 308L256 330L234 308L256 286Z" fill="#D97706"/>
+</svg>
