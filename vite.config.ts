@@ -30,7 +30,7 @@ export default defineConfig({
         theme_color: '#1E3A8A',
         background_color: '#F7F7F5',
         display: 'standalone',
-        start_url: '/Nhist_07/',
+        start_url: '/hist_07/',
         scope: '/hist_07/',
         lang: 'ru',
         icons: [
